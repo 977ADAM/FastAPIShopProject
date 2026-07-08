@@ -49,7 +49,7 @@ filterwarnings = ["error::DeprecationWarning"]
 [dependency-groups]
 dev = [
     "httpx>=0.28.1",
-    "mypy>=2.1.0",
+    "mypy>=2.2.0",
     "pytest>=9.1.1",
     "ruff>=0.15.19",
 ]
